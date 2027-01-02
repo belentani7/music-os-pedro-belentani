@@ -36,3 +36,8 @@ music_os_history.json
 *.corrupt-*
 stress_test_report.json
 salida/
+
+# Personal development artifacts (not product files)
+/.cursor/
+/.cursorrules
+/.vscode/
